@@ -1,0 +1,43 @@
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit Secrets
+.streamlit/secrets.toml
+
+# Environment Variables
+.env
+.env.*
+
+# Local Database and Patient Data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded Images
+uploads/
+*.jpg
+*.jpeg
+*.png
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE Settings
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

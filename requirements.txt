@@ -1,0 +1,8 @@
+streamlit
+google-genai
+opencv-python-headless
+pytesseract
+pydantic
+pillow
+pandas
+numpy
