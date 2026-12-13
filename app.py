@@ -17,7 +17,7 @@ from google.genai import types
 
 import pytesseract
 
-pytesseract.pytesseract.tesseract_cmd = r"F:\OCR\tesseract.exe"
+pytesseract.pytesseract.tesseract_cmd = "/usr/bin/tesseract"
 # =========================================================
 # APP CONFIGURATION
 # =========================================================
