@@ -1,7 +1,3 @@
-import pypandoc
-
-readme = r"""# MediScan AI
-
 **AI-Powered Prescription Extraction and Medical Explanation System**
 
 MediScan AI is a Streamlit-based application that helps extract structured information from doctor prescription images. It combines image preprocessing, Tesseract OCR, and Gemini Vision to identify prescription details and present them in an organized format. It can also provide Bangla explanations of extracted diagnoses, medicines, and medical tests.
@@ -74,7 +70,7 @@ The SQLite database is created locally when the application saves prescription r
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/MediScanAi.git
+git clone https://github.com/YOUR-USERNAME/MediScanAi.git](https://github.com/Sa-Fi/Prescripto-AI-Smart-Prescription-Reader
 cd MediScanAi
 ```
 
